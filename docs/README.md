@@ -11,6 +11,35 @@ overcome the arena's challenges and survive to tell his tale, or will this be hi
  
  This project was developed by Filipe Cruz (up202404158), Pedro Postiga (up202404966) and Vasco Guimarães (up202403604).
 
+## 🚀 How to Run the Game
+
+To run this game, you need to have **Java JDK 17** (or higher) installed on your system.
+
+### 🎮 Running the Game (Recommended)
+
+Since the project uses Gradle, you can easily build and run the game using the provided Gradle wrapper from the root directory of the project:
+
+- **On Windows (PowerShell/CMD):**
+  ```bash
+  .\gradlew.bat run
+  ```
+
+- **On Linux / macOS:**
+  ```bash
+  ./gradlew run
+  ```
+
+### 🧪 Running Tests & Coverage
+
+You can also execute the automated tests and generate reports:
+
+- **Run standard unit tests:**
+  - On Windows: `.\gradlew.bat test`
+  - On Linux/macOS: `./gradlew test`
+
+- **Run Pitest (Mutation Testing):**
+  - On Windows: `.\gradlew.bat pitest`
+  - On Linux/macOS: `./gradlew pitest`
 
 
 ## Features
